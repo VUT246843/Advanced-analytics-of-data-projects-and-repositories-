@@ -1,0 +1,116 @@
+              <goal>enforce</goal>
+      <groupId>io.grpc</groupId>
+  </dependencyManagement>
+        <artifactId>maven-enforcer-plugin</artifactId>
+    <!-- required for jdk9 -->
+    </dependencies>
+      <groupId>io.grpc</groupId>
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+      <groupId>io.grpc</groupId>
+            <configuration>
+    </dependency>
+
+            <goals>
+
+        <version>${grpc.version}</version>
+      <plugin>
+              <goal>compile</goal>
+          </execution>
+    </dependency>
+        <executions>
+      <extension>
+          <protocArtifact>com.google.protobuf:protoc:${protoc.version}:exe:${os.detected.classifier}</protocArtifact>
+    </plugins>
+    <dependency>
+      <artifactId>grpc-testing</artifactId>
+    <dependency>
+  <url>https://github.com/grpc/grpc-java</url>
+  </build>
+    </dependency>
+        <configuration>
+    </dependency>
+        </executions>
+      <groupId>io.grpc</groupId>
+    <dependency>
+            </goals>
+        <artifactId>os-maven-plugin</artifactId>
+        <groupId>org.apache.maven.plugins</groupId>
+    <dependency>
+  <modelVersion>4.0.0</modelVersion>
+          <pluginId>grpc-java</pluginId>
+    <maven.compiler.source>1.8</maven.compiler.source>
+          <execution>
+  <version>1.81.0-SNAPSHOT</version><!-- CURRENT_GRPC_VERSION -->
+        <scope>import</scope>
+      <scope>test</scope>
+  <!-- Feel free to delete the comment at the end of these lines. It is just
+</project>
+      </dependency>
+    <dependency>
+      </plugin>
+      <artifactId>grpc-netty-shaded</artifactId>
+        </executions>
+  <properties>
+    <maven.compiler.target>1.8</maven.compiler.target>
+    <protoc.version>3.25.8</protoc.version>
+        <artifactId>protobuf-maven-plugin</artifactId>
+    <dependency>
+  <artifactId>example-dualstack</artifactId>
+      </extension>
+      <version>4.13.2</version>
+  </properties>
+        <executions>
+       for safely updating the version in our release process. -->
+          <pluginArtifact>io.grpc:protoc-gen-grpc-java:${grpc.version}:exe:${os.detected.classifier}</pluginArtifact>
+      <dependency>
+  <packaging>jar</packaging>
+      <groupId>junit</groupId>
+    <dependency>
+            <goals>
+  <build>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  <groupId>io.grpc</groupId>
+      <groupId>io.grpc</groupId>
+      <artifactId>grpc-protobuf</artifactId>
+    <plugins>
+
+        <artifactId>grpc-bom</artifactId>
+        <groupId>org.xolstice.maven.plugins</groupId>
+    </dependency>
+      </plugin>
+    </dependency>
+    <dependencies>
+        <type>pom</type>
+
+    <extensions>
+            </goals>
+            <id>enforce</id>
+      <artifactId>grpc-stub</artifactId>
+  <dependencyManagement>
+        <version>0.6.1</version>
+      <plugin>
+        <groupId>kr.motd.maven</groupId>
+      <scope>test</scope>
+  <dependencies>
+        <groupId>io.grpc</groupId>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+              <goal>compile-custom</goal>
+  </dependencies>
+          <execution>
+          </execution>
+      <artifactId>grpc-services</artifactId>
+        <version>1.7.1</version>
+            </configuration>
+              </rules>
+              <rules>
+    </extensions>
+    </dependency>
+        </configuration>
+      <artifactId>grpc-netty</artifactId>
+    <grpc.version>1.81.0-SNAPSHOT</grpc.version><!-- CURRENT_GRPC_VERSION -->
+                <requireUpperBoundDeps/>
+      <scope>runtime</scope>
+  <name>example-dualstack</name>
+      <groupId>io.grpc</groupId>
+      <artifactId>junit</artifactId>
+        <version>3.5.0</version>

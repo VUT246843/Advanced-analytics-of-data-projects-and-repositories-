@@ -1,0 +1,110 @@
+      env:
+        key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+    - name: Run example bazel build
+      run: bazelisk test //... --enable_bzlmod=${{ matrix.bzlmod }}
+      uses: actions/upload-artifact@v4
+        name: Test Reports (JRE ${{ matrix.jre }})
+  bazel:
+        path: /tmp/protobuf-cache
+
+        restore-keys: |
+
+    steps:
+    steps:
+          ~/.gradle/wrapper
+
+    - name: Run bazel test
+
+          ~/.m2/repository
+          ./*/build/reports/tests/**
+      matrix:
+    - name: Run bazel build
+      run: test -z "$(git status --porcelain)" || (git status && echo Error Working directory is not clean. Forget to commit generated files? && false)
+      if: ${{ failure() }}
+        restore-keys: |
+        key: ${{ runner.os }}-maven-${{ hashFiles('buildscripts/make_dependencies.sh') }}
+      run: bazelisk build //... --enable_bzlmod=${{ matrix.bzlmod }}
+    - uses: actions/setup-java@v4
+          !~/.m2/repository/io/grpc
+
+    - name: Check versions match in MODULE.bazel and repositories.bzl
+    - name: Coveralls
+    - name: Check for modified codegen
+      run: buildscripts/kokoro/unix.sh
+        COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLS_REPO_TOKEN }}
+  schedule:
+    - 'v1.*'
+      working-directory: ./examples
+    runs-on: ubuntu-latest
+    - name: Post Failure Upload Test Reports to Artifacts
+      uses: actions/cache@v4
+          ${{ runner.os }}-gradle-
+        java-version: ${{ matrix.jre }}
+      uses: actions/cache@v4
+    env:
+
+    - name: Bazel cache
+    strategy:
+      if: matrix.jre == 8 # Upload once, instead of for each job in the matrix
+      with:
+        path: |
+    - uses: actions/checkout@v4
+      USE_BAZEL_VERSION: 7.7.1
+        token: ${{ secrets.CODECOV_TOKEN }}
+    - name: Build
+      with:
+    - name: Maven cache
+  tests:
+
+      with:
+permissions:
+
+                <(sed -n '/GRPC_DEPS_START/,/GRPC_DEPS_END/ {/GRPC_DEPS_/! p}' repositories.bzl)
+        path: |
+      matrix:
+    - master
+    strategy:
+      uses: codecov/codecov-action@v4
+          ~/.cache/bazel/*/cache
+        retention-days: 14
+
+on:
+          ${{ runner.os }}-maven-
+      uses: actions/cache@v4
+
+      run: bazelisk build //... --enable_bzlmod=${{ matrix.bzlmod }}
+jobs:
+
+      uses: actions/cache@v4
+        path: |
+  - cron: '54 19 * * SUN' # weekly at a "random" time
+
+      with:
+    runs-on: ubuntu-latest
+    - name: Protobuf cache
+      fail-fast: false # Should swap to true if we grow a large matrix
+
+      with:
+        diff -u <(sed -n '/GRPC_DEPS_START/,/GRPC_DEPS_END/ {/GRPC_DEPS_/! p}' MODULE.bazel) \
+    - name: Gradle cache
+    - uses: actions/checkout@v4
+          ~/.cache/bazelisk/downloads
+    - name: Codecov
+  pull_request:
+      with:
+    branches:
+          ~/.gradle/caches
+  contents: read
+  push:
+        key: ${{ runner.os }}-bazel-${{ env.USE_BAZEL_VERSION }}-${{ hashFiles('WORKSPACE', 'repositories.bzl') }}
+name: GitHub Actions Linux Testing
+
+        distribution: 'temurin'
+        jre: [8, 11, 17, 21]
+        path: |
+        bzlmod: [true, false]
+      with:
+        key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml', 'build.gradle') }}
+      run: ./gradlew :grpc-all:coveralls -PskipAndroid=true -x compileJava
+          ./*/*/build/reports/tests/**
+      run: |

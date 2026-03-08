@@ -1,0 +1,13 @@
+
+permissions:
+      - uses: gradle/actions/wrapper-validation@v4
+    name: "Gradle wrapper validation"
+  contents: read
+      - uses: actions/checkout@v4
+
+    runs-on: ubuntu-latest
+    steps:
+jobs:
+on: [push, pull_request]
+name: "Validate Gradle Wrapper"
+  validation:

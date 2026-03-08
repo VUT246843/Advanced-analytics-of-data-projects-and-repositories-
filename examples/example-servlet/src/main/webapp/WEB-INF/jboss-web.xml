@@ -1,0 +1,9 @@
+  <context-root>/</context-root>
+<!-- Need this file for deployment to WildFly  -->
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<?xml version="1.0" encoding="UTF-8"?>
+  http://www.jboss.com/xml/ns/javaee
+    xsi:schemaLocation="
+</jboss-web>
+<jboss-web xmlns="http://www.jboss.com/xml/ns/javaee"
+  http://www.jboss.org/j2ee/schema/jboss-web_5_1.xsd">

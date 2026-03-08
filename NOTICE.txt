@@ -1,0 +1,62 @@
+    * okhttp/third_party/okhttp
+  * LICENSE:
+Licensed under the Apache License, Version 2.0 (the "License");
+  * LOCATION_IN_GRPC:
+  * HOMEPAGE:
+
+This product contains a modified portion of 'Envoy', an open source
+cloud-native high-performance edge/middle/service proxy, which can be
+  * LICENSE:
+See the License for the specific language governing permissions and
+an open source protoc plugin to generate polyglot message validators,
+  * NOTICE:
+    * xds/third_party/envoy/NOTICE
+You may obtain a copy of the License at
+at:
+HTTP & SPDY client for Android and Java applications, which can be obtained
+    * xds/third_party/envoy
+    * xds/third_party/udpa
+  * HOMEPAGE:
+
+which can be obtained at:
+an open source universal data plane API, which can be obtained at:
+This product contains a modified portion of 'protoc-gen-validate (PGV)',
+Copyright 2014 The gRPC Authors
+-----------------------------------------------------------------------
+  * LOCATION_IN_GRPC:
+    * xds/third_party/udpa/LICENSE (Apache License 2.0)
+This product contains a modified portion of 'OkHttp', an open source
+    * xds/third_party/protoc-gen-validate
+    * https://github.com/cncf/udpa
+    * xds/third_party/envoy/LICENSE (Apache License 2.0)
+  * LOCATION_IN_GRPC:
+  * NOTICE:
+
+  * LICENSE:
+  * LOCATION_IN_GRPC:
+
+      * xds/third_party/protoc-gen-validate/NOTICE
+limitations under the License.
+
+
+Unless required by applicable law or agreed to in writing, software
+obtained at:
+    * okhttp/third_party/okhttp/LICENSE (Apache License 2.0)
+
+
+you may not use this file except in compliance with the License.
+  * HOMEPAGE:
+distributed under the License is distributed on an "AS IS" BASIS,
+  * LICENSE:
+This product contains a modified portion of 'udpa',
+    * https://github.com/envoyproxy/protoc-gen-validate
+
+    * https://github.com/square/okhttp
+    * xds/third_party/protoc-gen-validate/LICENSE (Apache License 2.0)
+
+
+
+    * https://www.envoyproxy.io
+    http://www.apache.org/licenses/LICENSE-2.0
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  * HOMEPAGE:

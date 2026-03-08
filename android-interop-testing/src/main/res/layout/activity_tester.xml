@@ -1,0 +1,138 @@
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+      android:onClick="startLargeUnary"
+      android:layout_height="wrap_content"
+        />
+        />
+    >
+      >
+
+      android:onClick="startServerStreaming"
+      android:layout_width="match_parent"
+  <Button
+        android:textColor="@color/focus"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+    android:orientation="vertical"
+      android:layout_width="match_parent"
+
+    <CheckBox android:id="@+id/use_uds_checkbox"
+        android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      tools:ignore="OnClick"
+      tools:ignore="OnClick"
+      tools:ignore="OnClick"
+      android:layout_width="match_parent"
+        android:text="Use Test Cert"
+      android:text="Empty Unary"
+        android:inputType="text"
+    <TextView
+      android:text="Server Streaming"
+      android:layout_height="wrap_content"
+
+
+      />
+  <LinearLayout
+      android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+      android:id="@+id/client_streaming_button"
+      android:text="Large Unary"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+      android:layout_width="match_parent"
+        android:layout_width="wrap_content"
+      android:onClick="startClientStreaming"
+        android:hint="Enter Host"
+        android:layout_height="wrap_content"
+      android:layout_width="match_parent"
+    android:layout_height="match_parent"
+      android:layout_height="wrap_content"
+  <Button
+      android:layout_width="match_parent"
+        android:id="@+id/host_edit_text"
+      >
+    android:orientation="horizontal">
+        />
+        android:textColor="@color/focus"
+  <Button
+      android:layout_height="wrap_content"
+
+    android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+      >
+  </LinearLayout>
+      tools:ignore="OnClick"
+      android:layout_width="match_parent"
+        android:layout_width="0dp"
+        android:layout_width="match_parent"
+      android:id="@+id/result_area"
+      android:id="@+id/large_unary_button"
+    tools:context=".MainActivity"
+
+      android:text="Ping Pong"
+        android:layout_height="wrap_content"
+      android:layout_height="wrap_content"
+        android:hint="Enter Unix Domain Socket Abstract Namespace Address"
+        android:id="@+id/port_edit_text"
+  <ScrollView
+
+      android:layout_width="match_parent"
+        android:textSize="16sp"
+      android:orientation="horizontal"
+        android:layout_width="fill_parent"
+      android:onClick="startEmptyUnary"
+  </LinearLayout>
+      />
+    <EditText
+      android:layout_width="match_parent"
+  <TextView
+      />
+      android:id="@+id/ping_pong_button"
+      />
+
+  </ScrollView>
+        android:text="Use UDS (SSL not supported)"
+        android:enabled="false"
+        android:layout_weight="1"
+      android:text="Client Streaming"
+    <CheckBox android:id="@+id/test_cert_checkbox"
+        android:id="@+id/grpc_response_text"
+      android:text="Response:"
+      />
+
+        />
+      tools:ignore="OnClick"
+      android:fillViewport="true"
+      android:layout_height="wrap_content"
+        android:onClick="enableUds"
+  <Button
+  <Button
+      />
+      android:id="@+id/empty_unary_button"
+
+  </LinearLayout>
+        android:id="@+id/uds_proxy_edit_text"
+  <LinearLayout
+  <LinearLayout
+        tools:ignore="OnClick"
+        android:inputType="text"
+      android:paddingTop="12dp"
+        />
+      android:onClick="startPingPong"
+
+      android:textSize="16sp"
+      android:scrollbars="vertical"
+        android:layout_height="wrap_content"
+      android:layout_height="wrap_content"
+    <EditText
+      android:orientation="horizontal"
+      android:layout_width="fill_parent"
+</LinearLayout>
+        android:hint="Enter Port"
+
+      android:layout_height="wrap_content"
+        />
+      android:id="@+id/server_streaming_button"
+    <EditText
+      android:paddingBottom="12dp"
+    xmlns:tools="http://schemas.android.com/tools"
+

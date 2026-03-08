@@ -1,0 +1,14 @@
+        target: auto
+    changes:
+  status:
+      default:
+        threshold: 1
+        target: '80'
+comment: off
+          - nonExistantBranchToDisableTheFeature
+      default:
+      default:
+coverage:
+        branches:
+    patch:
+    project:

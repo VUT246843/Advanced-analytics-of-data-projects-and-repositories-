@@ -1,0 +1,229 @@
+        <module name="Indentation">
+        <module name="UnusedImports"/>
+        <module name="GenericWhitespace">
+            <!-- TODO(ejona): too strict, as one-character parameter names are permitted.
+             value="WhitespaceAround: ''{0}'' is not preceded with whitespace."/>
+            <message key="name.invalidPattern"
+            <property name="format" value="\\u00(08|09|0(a|A)|0(c|C)|0(d|D)|22|27|5(C|c))|\\(0(10|11|12|14|15|42|47)|134)"/>
+        <module name="ModifierOrder"/>
+    To completely disable a check, just comment it out or delete it from the file.
+        <module name="NonEmptyAtclauseDescription"/>
+    <property name="fileExtensions" value="java, properties, xml"/>
+        <module name="TypeName">
+    <property name="severity" value="error"/>
+<!DOCTYPE module PUBLIC
+        </module>
+    </module>
+            <property name="tokens" value="VARIABLE_DEF"/>
+        <module name="MethodParamPad"/>
+        <module name="JavadocTagContinuationIndentation"/>
+            <property name="message" value="Avoid using corresponding octal or Unicode escape."/>
+            <property name="tokens" value="STRING_LITERAL, CHAR_LITERAL"/>
+        </module>
+            <property name="allowNoEmptyLineBetweenFields" value="true"/>
+        </module>
+             value="GenericWhitespace ''{0}'' is preceded with whitespace."/>
+            <property name="caseIndent" value="2"/>
+        <module name="UpperEll"/>
+            <property name="format" value="(^[A-Z][0-9]?)$|([A-Z][a-zA-Z0-9]*[T]$)"/>
+    </module>
+        <!-- TODO(ejona): Upstream? -->
+            <message key="name.invalidPattern"
+            <property name="eachLine" value="true"/>
+    http://checkstyle.sf.net (or in your downloaded distribution).
+        <module name="MethodName">
+            <!-- TODO(ejona): Too restrictive for tests
+        <module name="AnnotationLocation">
+            <property name="tokens" value="BAND, BOR, BSR, BXOR, DIV, EQUAL, GE, GT, LAND, LE, LITERAL_INSTANCEOF, LOR, LT, MINUS, MOD, NOT_EQUAL, PLUS, QUESTION, SL, SR, STAR "/>
+        <module name="WhitespaceAround">
+      <property name="fileExtensions" value="java"/>
+            <property name="format" value="^[a-z][a-z0-9][a-zA-Z0-9]*$"/>
+            <message key="name.invalidPattern"
+        <module name="RightCurly">
+    <module name="LineLength">
+            <property name="allowMissingReturnTag" value="true"/>
+            <property name="format" value="(^[A-Z][0-9]?)$|([A-Z][a-zA-Z0-9]*[T]$)"/>
+<module name = "Checker">
+             value="GenericWhitespace ''{0}'' is not preceded with whitespace."/>
+    <!-- See http://checkstyle.sf.net/config_whitespace.html -->
+             value="Local variable name ''{0}'' must match pattern ''{1}''."/>
+        <module name="JavadocParagraph"/>
+        <module name="VariableDeclarationUsageDistance"/-->
+        <module name="JavadocMethod">
+             <message key="ws.preceded"
+        <module name="InterfaceTypeParameterName">
+        <module name="NeedBraces"/>
+            <property name="allowedAbbreviationLength" value="1"/>
+            <property name="tokens" value="DOT"/>
+        </module>
+        <module name="EmptyCatchBlock">
+        <module name="MethodTypeParameterName">
+             value="Class type name ''{0}'' must match pattern ''{1}''."/>
+        </module>
+            <property name="tokens" value="COMMA"/>
+        </module>
+            <property name="tokens" value="CLASS_DEF, INTERFACE_DEF, ENUM_DEF, METHOD_DEF, CTOR_DEF"/>
+            <property name="format" value="^[a-z][a-z0-9][a-zA-Z0-9_]*$"/>
+             <message key="ws.notPreceded"
+             value="Parameter name ''{0}'' must match pattern ''{1}''."/>
+    </module>
+        <property name="max" value="100"/>
+<?xml version="1.0"?>
+          "http://www.puppycrawl.com/dtds/configuration_1_3.dtd">
+            <property name="format" value="^[a-z][a-zA-Z0-9]*$"/>
+            <property name="accessModifiers" value="public"/>
+            <property name="separateLineBetweenGroups" value="true"/>
+        <module name="NoFinalizer"/>
+            <property name="customImportOrderRules" value="STATIC###THIRD_PARTY_PACKAGE"/>
+        <module name="MultipleVariableDeclarations"/>
+        <module name="OperatorWrap">
+      <property name="ignoreLines" value="2"/>
+        <module name="OneTopLevelClass"/>
+        <module name="CatchParameterName">
+        </module>
+        </module>
+            <property name="format" value="^[a-z][a-z0-9][a-zA-Z0-9]*$"/-->
+            <!-- TODO(ejona): too strict, as one-character parameter names are permitted
+                 Add support for Unicode.
+        <module name="CommentsIndentation"/>
+            <message key="name.invalidPattern"
+        <module name="EmptyBlock">
+        <module name="EmptyLineSeparator">
+            <property name="sortImportsInGroupAlphabetically" value="true"/>
+            <property name="allowMissingParamTags" value="true"/>
+        </module>
+        </module>
+             value="Catch parameter name ''{0}'' must match pattern ''{1}''."/>
+        <module name="IllegalTokenText">
+            <message key="name.invalidPattern"
+            <property name="forbiddenSummaryFragments" value="^@return the *|^This method returns |^A [{]@code [a-zA-Z0-9]+[}]( is a )"/>
+        <module name="LeftCurly"/>
+            <property name="allowByTailComment" value="true"/>
+    <module name="TreeWalker">
+    
+        <module name="SeparatorWrap">
+            <message key="name.invalidPattern"
+            <property name="throwsIndent" value="4"/>
+    <!-- Checks for whitespace                               -->
+        <module name="CustomImportOrder">
+            <property name="target" value="CLASS_DEF, INTERFACE_DEF, ENUM_DEF, METHOD_DEF, CTOR_DEF, VARIABLE_DEF"/>
+            <property name="allowNonPrintableEscapes" value="true"/>
+        </module>
+            <message key="name.invalidPattern"
+        <module name="FallThrough"/>
+            <message key="name.invalidPattern"
+        <module name="ParameterName">
+        <module name="SingleLineJavadoc">
+    <module name="Header">
+    <property name="charset" value="UTF-8"/>
+        <property name="ignorePattern" value="^package.*|^import.*|a href|href|http://|https://|ftp://"/>
+
+            <property name="braceAdjustment" value="0"/>
+        </module>
+            <property name="allowEmptyConstructors" value="true"/>
+        </module>
+</module>
+        <module name="AvoidStarImport"/>
+            <property name="format" value="^[a-z][a-z0-9][a-zA-Z0-9]*$"/-->
+        </module>
+        </module>
+        </module>
+ -->
+    </module>
+             value="GenericWhitespace ''{0}'' is followed by whitespace."/>
+            <property name="allowEmptyTypes" value="true"/>
+            <message key="name.invalidPattern"
+        <module name="OverloadMethodsDeclarationOrder"/>
+            <property name="exceptionVariableName" value="expected"/>
+    Checkstyle is very configurable. Be sure to read the documentation at
+    <module name="SuppressionSingleFilter">
+
+        </module>
+        <module name="SummaryJavadoc">
+        <!-- TODO(ejona): Does not consider assignment during declaration as a usage.
+            <property name="tagOrder" value="@param, @return, @throws, @deprecated"/>
+            <property name="allowEmptyMethods" value="true"/>
+             value="Member name ''{0}'' must match pattern ''{1}''."/>
+        <module name="AnnotationLocation">
+          "-//Puppy Crawl//DTD Check Configuration 1.3//EN"
+            <property name="allowedAnnotations" value="Override, Test, Before, After, BeforeClass, AfterClass, Setup, TearDown"/>
+        <module name="FileTabCharacter">
+        </module>
+             value="Method name ''{0}'' must match pattern ''{1}''."/>
+        <module name="AvoidEscapedUnicodeCharacters">
+        <!-- Prefer using the same name as in Animal Sniffer -->
+            <property name="lineWrappingIndentation" value="4"/>
+
+<!--
+        </module>
+             value="WhitespaceAround: ''{0}'' is not followed by whitespace. Empty blocks may only be represented as '{}' when not part of a multi-block statement (4.1.3)"/>
+        <module name="AtclauseOrder">
+            <!-- TODO(ejona): too strict, as one-character parameter names are permitted.
+            <property name="arrayInitIndent" value="2"/>
+
+        </module>
+        </module>
+            <property name="format" value="^[a-z][a-zA-Z0-9]*$"/>
+        <module name="MemberName">
+             value="GenericWhitespace ''{0}'' should followed by whitespace."/>
+
+        <property name="checks" value="AbbreviationAsWordInName"/>
+            <property name="ignoreFinal" value="false"/>
+
+
+    Checkstyle configuration that checks the Google coding conventions from Google Java Style
+        </module>
+            <property name="format" value="^[^A-Z]"/>
+            <property name="option" value="NL"/>
+            <property name="ignoreInlineTags" value="false"/-->
+            <property name="option" value="nl"/>
+        </module>
+      <property name="headerFile" value="${config_loc}/checkstyle.license"/>
+            <message key="ws.notFollowed"
+            <property name="format" value="^[a-z]+(\.[a-z][a-z0-9]*)*$"/>
+        <module name="OneStatementPerLine"/>
+        <module name="NoLineWrap"/>
+        </module>
+        <module name="SeparatorWrap">
+        </module>
+             <message key="ws.illegalFollow"
+        <module name="OuterTypeFilename"/>
+    that can be found at https://google.github.io/styleguide/javaguide.html.
+        <module name="ClassTypeParameterName">
+            <property name="allowEmptyLoops" value="true"/>
+        </module>
+        </module>
+             value="Method type name ''{0}'' must match pattern ''{1}''."/>
+            <message key="ws.followed"
+        <module name="AbbreviationAsWordInName">
+             value="Interface type name ''{0}'' must match pattern ''{1}''."/>
+    Authors: Max Vetrenko, Ruslan Diachenko, Roman Ivanov.
+             value="Type name ''{0}'' must match pattern ''{1}''."/>
+        </module>
+            <property name="tokens" value="VARIABLE_DEF"/>
+        <property name="files" value="IgnoreJRERequirement.java"/>
+            <property name="tokens" value="CLASS_DEF, METHOD_DEF, CTOR_DEF, LITERAL_FOR, LITERAL_WHILE, LITERAL_DO, STATIC_INIT, INSTANCE_INIT"/>
+            <property name="format" value="(^[A-Z][0-9]?)$|([A-Z][a-zA-Z0-9]*[T]$)"/>
+        </module>
+             <message key="ws.notPreceded"
+            <property name="allowEscapesForControlCharacters" value="true"/>
+            <property name="option" value="EOL"/>
+            <property name="allowedAnnotations" value="Override, Test"/-->
+
+        </module>
+        <module name="ArrayTypeStyle"/>
+        <module name="LocalVariableName">
+            <property name="basicOffset" value="2"/>
+            <property name="allowSamelineMultipleAnnotations" value="true"/>
+        </module>
+
+        <module name="PackageName">
+            <property name="tokens" value="LITERAL_TRY, LITERAL_FINALLY, LITERAL_IF, LITERAL_ELSE, LITERAL_SWITCH"/>
+             value="Package name ''{0}'' must match pattern ''{1}''."/>
+        <module name="MissingSwitchDefault"/>
+            <message key="name.invalidPattern"
+            <property name="format" value="^[a-z][a-z0-9][a-zA-Z0-9]*$"/-->
+            <property name="allowOneCharVarInForLoop" value="true"/>
+            <!-- TODO(ejona): Based on mis-reading of style; consider upstreaming
+            <property name="option" value="TEXT"/>
+

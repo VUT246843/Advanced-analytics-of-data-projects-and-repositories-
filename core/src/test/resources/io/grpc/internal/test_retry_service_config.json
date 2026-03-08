@@ -1,0 +1,58 @@
+    "maxTokens": 10,
+{
+        }
+        "initialBackoff":"2.1s",
+          "method":"Foo2"
+        }
+  "loadBalancingPolicy":"round_robin",
+        {
+      "name":[
+        "backoffMultiplier":2,
+      "name":[
+        "maxAttempts":3,
+    {
+      }
+    }
+          "RESOURCE_EXHAUSTED"
+          "service":"SimpleService1",
+      ],
+        "maxAttempts":5,
+      "name":[
+      "waitForReady":false,
+    "tokenRatio": 0.1
+        {
+      "retryPolicy":{
+  "methodConfig":[
+
+  "retryThrottling": {
+}
+  ],
+          "service":"SimpleService2",
+      ],
+          "service":"SimpleService2"
+        }
+      "waitForReady":true,
+        "retryableStatusCodes":[
+        {
+    {
+      "retryPolicy":{
+        "initialBackoff":"0.1s",
+  }
+          "service":"SimpleService1"
+    },
+        "retryableStatusCodes":[
+      ],
+        "backoffMultiplier":3,
+    },
+      "waitForReady":false
+          "UNAVAILABLE",
+        {
+        ]
+        ]
+        "maxBackoff":"1s",
+          "UNAVAILABLE"
+          "method":"Foo1"
+    {
+        },
+        "maxBackoff":"2.2s",
+      }

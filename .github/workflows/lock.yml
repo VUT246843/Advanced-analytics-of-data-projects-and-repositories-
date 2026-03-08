@@ -1,0 +1,20 @@
+    runs-on: ubuntu-latest
+  issues: write
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+permissions:
+
+on:
+          issue-inactive-days: 90
+name: 'Lock Threads'
+  lock:
+
+  pull-requests: write
+          pr-inactive-days: 90
+      - uses: dessant/lock-threads@v5
+
+  schedule:
+          github-token: ${{ github.token }}
+jobs:
+    steps:
+        with:

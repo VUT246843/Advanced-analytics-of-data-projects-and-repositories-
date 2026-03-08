@@ -1,0 +1,12 @@
+          "x5c": "VALUE_DOESN'T_MATTER"
+    "google.com": {
+{
+        }
+  "trust_domains": {
+          "kty": "RSA",
+  }
+      ]
+          "use": "i_am_not_x509-svid",
+        {
+      "keys": [
+}    }

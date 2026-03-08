@@ -1,0 +1,17 @@
+    "environment" : "example-client"
+  "labels": {
+  },
+  }
+    }],
+{
+    }]
+}
+    "server_rpc_events": [{
+    "client_rpc_events": [{
+      "methods": ["helloworld.Greeter/*"]
+      "methods": ["helloworld.Greeter/*"]
+    "sampling_rate": 1.0
+  "cloud_trace": {
+  "cloud_logging": {
+  "cloud_monitoring": {},
+  },

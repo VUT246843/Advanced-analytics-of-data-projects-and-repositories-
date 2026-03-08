@@ -1,0 +1,23 @@
+    <application
+            android:label="@string/app_name"
+        android:label="@string/app_name"
+                <category android:name="android.intent.category.LAUNCHER" />
+        </activity>
+
+            <intent-filter>
+    <uses-permission android:name="android.permission.INTERNET" />
+    package="io.grpc.clientcacheexample" >
+            android:name="io.grpc.clientcacheexample.ClientCacheExampleActivity"
+
+</manifest>
+            android:exported="true" >
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+                <action android:name="android.intent.action.MAIN" />
+    </application>
+        android:theme="@style/Base.V7.Theme.AppCompat.Light" >
+
+        android:icon="@mipmap/ic_launcher"
+<?xml version="1.0" encoding="utf-8"?>
+        <activity
+            </intent-filter>
+        android:allowBackup="false"

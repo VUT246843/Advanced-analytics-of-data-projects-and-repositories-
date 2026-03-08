@@ -1,0 +1,54 @@
+          "UNAVAILABLE"
+        "maxAttempts":5,
+      "hedgingPolicy":{
+        "nonFatalStatusCodes":[
+          "method":"Foo1"
+      "hedgingPolicy":{
+        ]
+    "tokenRatio": 0.1
+          "service":"SimpleService1"
+        {
+        },
+  "retryThrottling": {
+          "RESOURCE_EXHAUSTED"
+        {
+  ],
+      }
+      ],
+      "name":[
+    {
+    }
+      "name":[
+      "waitForReady":true,
+    },
+        "maxAttempts":3,
+        }
+  }
+{
+    {
+          "UNAVAILABLE",
+    {
+        }
+        ]
+        "nonFatalStatusCodes":[
+        }
+          "service":"SimpleService2"
+      "waitForReady":false,
+        {
+    },
+      }
+      ],
+      ],
+          "method":"Foo2"
+        "hedgingDelay":"0.1s",
+          "service":"SimpleService1",
+  "methodConfig":[
+}
+        "hedgingDelay":"2.1s",
+
+        {
+      "name":[
+      "waitForReady":false
+    "maxTokens": 10,
+          "service":"SimpleService2",
+  "loadBalancingPolicy":"round_robin",

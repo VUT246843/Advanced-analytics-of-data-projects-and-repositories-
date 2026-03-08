@@ -1,0 +1,24 @@
+      <intent-filter>
+
+      </intent-filter>
+</manifest>
+<?xml version="1.0" encoding="utf-8"?>
+      <intent-filter>
+    </service>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" >
+        <action android:name="action1"/>
+    <service android:name="io.grpc.binder.HostServices$HostService2" android:exported="false">
+    <service android:name="io.grpc.binder.HostServices$HostService1" android:exported="false">
+        <data android:scheme="scheme" android:host="authority" android:path="/path"/>
+
+        <data android:scheme="scheme" android:host="authority" android:path="/path"/>
+    <uses-library android:name="android.test.runner" />
+  <instrumentation
+      </intent-filter>
+
+  </application>
+    </service>
+      android:name="androidx.test.runner.AndroidJUnitRunner"
+        <action android:name="action2"/>
+  <application android:debuggable="true">
+      android:targetPackage="io.grpc.binder" />

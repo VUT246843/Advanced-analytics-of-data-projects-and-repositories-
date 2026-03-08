@@ -1,0 +1,158 @@
+  <properties>
+        <version>3.7.1</version>
+      <artifactId>j2objc-annotations</artifactId>
+      <plugin>
+      <scope>test</scope>
+        <version>0.6.1</version>
+</project>
+                <requireUpperBoundDeps/>
+  <groupId>io.grpc</groupId>
+      </extension>
+        <groupId>io.grpc</groupId>
+      <version>3.1</version>
+        <version>3.5.0</version>
+    </dependency>
+      <groupId>io.grpc</groupId>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      <!-- gRPC uses java.util.ServiceLoader, which reads class names from
+            <id>make-assembly</id>
+        <type>pom</type>
+    </dependency>
+    <dependencies>
+              <goal>enforce</goal>
+      <scope>test</scope>
+          <execution>
+      <artifactId>grpc-stub</artifactId>
+        jar that includes dependencies, you need to make sure the packaging tool
+            </goals>
+      <!-- If using maven-assembly-plugin, you need to add the metaInf-services
+            <goals>
+    <maven.compiler.source>1.8</maven.compiler.source>
+      <groupId>io.grpc</groupId>
+  <build>
+  <url>https://github.com/grpc/grpc-java</url>
+          <execution>
+      <extension>
+          <pluginArtifact>io.grpc:protoc-gen-grpc-java:${grpc.version}:exe:${os.detected.classifier}</pluginArtifact>
+    <dependency>
+      <groupId>io.grpc</groupId>
+      <groupId>io.grpc</groupId>
+      </plugin>
+    <dependency>
+  </dependencies>
+    </plugins>
+    </dependency>
+      <groupId>org.mockito</groupId>
+  <modelVersion>4.0.0</modelVersion>
+        handler to the descriptor, which requires making a copy of
+              <rules>
+              <goal>compile-custom</goal>
+      <artifactId>grpc-protobuf</artifactId>
+    <dependency>
+        <version>1.7.1</version>
+        META-INF/services in jars. If you package your application as a "fat"
+      <artifactId>grpc-services</artifactId>
+        https://maven.apache.org/plugins/maven-shade-plugin/examples/resource-transformers.html#ServicesResourceTransformer -->
+            <goals>
+        <version>${grpc.version}</version>
+    <plugins>
+    <dependency> <!-- Use newer version than in protobuf-java-util -->
+      </plugin>
+        <artifactId>maven-enforcer-plugin</artifactId>
+          </execution>
+        jar-with-dependencies. -->
+      <!-- If using maven-shade-plugin, use ServicesResourceTransformer, as
+    <protoc.version>3.25.8</protoc.version>
+  </properties>
+      <dependency>
+    <dependency>
+              </rules>
+    <dependency>
+      <scope>test</scope>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+          </execution>
+        </configuration>
+        <configuration>
+    </extensions>
+      <plugin>
+          <pluginId>grpc-java</pluginId>
+       for safely updating the version in our release process. -->
+  <name>examples</name>
+            </goals>
+            <configuration>
+    <dependency>
+        </executions>
+    <!-- required for JDK 8 -->
+    <maven.compiler.target>1.8</maven.compiler.target>
+    <grpc.version>1.81.0-SNAPSHOT</grpc.version><!-- CURRENT_GRPC_VERSION -->
+
+            <goals>
+
+  </build>
+          <descriptors>${project.basedir}/maven-assembly-jar-with-dependencies.xml</descriptors>
+
+  <version>1.81.0-SNAPSHOT</version><!-- CURRENT_GRPC_VERSION -->
+        <executions>
+    </dependency>
+    </dependency>
+        <scope>import</scope>
+            <phase>package</phase>
+
+      <plugin>
+            </goals>
+    <dependency>
+              <goal>compile</goal>
+  <artifactId>examples</artifactId>
+      </dependency>
+            <id>enforce</id>
+      </plugin>
+        documented by maven-shade-plugin.
+        <groupId>kr.motd.maven</groupId>
+    </dependencies>
+        </executions>
+      <version>4.4.0</version>
+        <artifactId>protobuf-maven-plugin</artifactId>
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+        <configuration>
+        </configuration>
+
+            </configuration>
+    <protobuf.version>3.25.8</protobuf.version>
+              <goal>single</goal>
+    <dependency>
+      <version>4.13.2</version>
+        </executions>
+        <artifactId>os-maven-plugin</artifactId>
+      <groupId>junit</groupId>
+    </dependency>
+      <artifactId>mockito-core</artifactId>
+        <artifactId>maven-assembly-plugin</artifactId>
+    </dependency>
+    </dependency>
+      <groupId>io.grpc</groupId>
+        <executions>
+        <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>grpc-testing</artifactId>
+          <protocArtifact>com.google.protobuf:protoc:${protoc.version}:exe:${os.detected.classifier}</protocArtifact>
+      <groupId>com.google.j2objc</groupId>
+  <dependencyManagement>
+      <artifactId>protobuf-java-util</artifactId>
+  <dependencies>
+      <artifactId>junit</artifactId>
+          <execution>
+  </dependencyManagement>
+        <executions>
+  <packaging>jar</packaging>
+  <!-- Feel free to delete the comment at the end of these lines. It is just
+      <artifactId>grpc-netty-shaded</artifactId>
+      <groupId>com.google.protobuf</groupId>
+        <groupId>org.xolstice.maven.plugins</groupId>
+    </dependency>
+      <version>${protobuf.version}</version>
+
+      <scope>runtime</scope>
+          </execution>
+        <artifactId>grpc-bom</artifactId>
+    <extensions>
+        concatenates duplicate files in META-INF/services. -->

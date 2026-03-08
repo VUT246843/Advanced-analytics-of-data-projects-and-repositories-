@@ -1,0 +1,12 @@
+        android:targetPackage="io.grpc.android.integrationtest" />
+<?xml version="1.0" encoding="utf-8"?>
+        android:name="android.support.multidex.MultiDexApplication" >
+
+    <instrumentation
+
+    <application
+
+    </application>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" >
+</manifest>
+        android:name="androidx.test.runner.AndroidJUnitRunner"

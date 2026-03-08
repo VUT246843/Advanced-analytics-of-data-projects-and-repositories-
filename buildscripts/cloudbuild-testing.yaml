@@ -1,0 +1,64 @@
+  logging: CLOUD_LOGGING_ONLY
+  - BUILD_ID=$BUILD_ID
+    echo "Performing cleanup now."
+
+  _GAE_SERVICE_ACCOUNT: appengine-testing-java@grpc-testing.iam.gserviceaccount.com
+    gcloud app services delete "$KOKORO_GAE_SERVICE" --version "cb-$BUILD_ID" --quiet
+  script: |
+
+
+steps:
+  name: gae-build
+    (gcloud app versions list --format="get(version.id)" \
+    # If the test fails, the deployment is leaked.
+  name: eclipse-temurin:17-jdk
+        --filter="service=$KOKORO_GAE_SERVICE AND NOT version : '$DUMMY_DEFAULT_VERSION' AND version.createTime<'-p1h'" \
+    - deploy
+    - --version=cb-$BUILD_ID
+  script: |
+- name: gcr.io/cloud-builders/docker
+  name: gcr.io/cloud-builders/gcloud
+- id: deploy
+  - GRADLE_FLAGS=-PskipCodegen=true -PskipAndroid=true
+    echo "Cleaning out stale deploys from previous runs, it is ok if this part fails"
+- id: runInteropTestRemote
+    - --service-account=$_GAE_SERVICE_ACCOUNT
+  name: gcr.io/cloud-builders/gcloud
+- id: cleanup
+  - KOKORO_GAE_SERVICE=java-gae-interop-test
+
+  script: |
+
+  env:
+substitutions:
+    - app
+  env:
+        -PgaeProjectId="$PROJECT_ID" :grpc-gae-interop-testing-jdk8:runInteropTestRemote
+    # Delete all versions whose name is not 'dummy-default' and is older than 1 hour.
+    set -e
+    #!/usr/bin/env bash
+    #!/usr/bin/env bash
+  allowFailure: true
+    # This expression is an ISO8601 relative date:
+
+  script: |
+    #!/usr/bin/env bash
+    exec ./gradlew $GRADLE_FLAGS :grpc-gae-interop-testing-jdk8:appengineStage
+    - --no-promote
+    - --no-stop-previous-version
+    - gae-interop-testing/gae-jdk8/build/staged-app/app.yaml
+- id: build
+    #!/usr/bin/env bash
+  - DUMMY_DEFAULT_VERSION=dummy-default
+  args:
+  - PROJECT_ID=$PROJECT_ID
+  machineType: E2_HIGHCPU_8
+options:
+    set -e
+    exec ./gradlew $GRADLE_FLAGS --stacktrace -PgaeDeployVersion="cb-$BUILD_ID" \
+        | xargs -i gcloud app services delete "$KOKORO_GAE_SERVICE" --version {} --quiet) || true
+- id: clean-stale-deploys
+  args: ['build', '-t', 'gae-build', 'buildscripts/gae-build/']
+  - GRADLE_OPTS=-Dorg.gradle.jvmargs='-Xmx1g'
+    # https://cloud.google.com/sdk/gcloud/reference/topic/datetimes
+  name: gcr.io/cloud-builders/gcloud

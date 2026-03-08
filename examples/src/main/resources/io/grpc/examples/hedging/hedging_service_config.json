@@ -1,0 +1,22 @@
+        "hedgingDelay": "1s"
+
+    "maxTokens": 10,
+      "hedgingPolicy": {
+        }
+          "method": "SayHello"
+        "maxAttempts": 3,
+  "methodConfig": [
+  }
+      ],
+          "service": "helloworld.Greeter",
+      "name": [
+    }
+    "tokenRatio": 0.1
+  ],
+
+}
+{
+    {
+        {
+      }
+  "retryThrottling": {

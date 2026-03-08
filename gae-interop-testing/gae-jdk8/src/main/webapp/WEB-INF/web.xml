@@ -1,0 +1,22 @@
+  version="2.5">
+  </servlet-mapping>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee"
+  </servlet>
+    <servlet-name>interoptest</servlet-name>
+    <url-pattern>/</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  <servlet-mapping>
+    <servlet-name>interoptest</servlet-name>
+  <servlet-mapping>
+    <servlet-class>io.grpc.testing.integration.LongLivedChannel</servlet-class>
+</web-app>
+    <servlet-name>longlivedchannel</servlet-name>
+  xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+<?xml version="1.0" encoding="utf-8"?>
+    <servlet-class>io.grpc.testing.integration.NettyClientInteropServlet</servlet-class>
+  xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+    <url-pattern>/long_lived_channel</url-pattern>
+    <servlet-name>longlivedchannel</servlet-name>
+  <servlet>
+  </servlet>

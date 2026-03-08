@@ -1,0 +1,110 @@
+        </executions>
+  <dependencyManagement>
+      <artifactId>mockito-core</artifactId>
+  <dependencies>
+            </goals>
+  </properties>
+  <!-- Feel free to delete the comment at the end of these lines. It is just
+  <artifactId>example-gauth</artifactId>
+      <groupId>io.grpc</groupId>
+      <scope>test</scope>
+  <version>1.81.0-SNAPSHOT</version><!-- CURRENT_GRPC_VERSION -->
+    </dependencies>
+    <maven.compiler.target>1.8</maven.compiler.target>
+      <artifactId>grpc-testing</artifactId>
+      <groupId>io.grpc</groupId>
+                <requireUpperBoundDeps/>
+      <artifactId>google-auth-library-oauth2-http</artifactId>
+    </dependency>
+    </dependency>
+        <groupId>kr.motd.maven</groupId>
+
+      <version>1.40.0</version>
+      <groupId>io.grpc</groupId>
+    <grpc.version>1.81.0-SNAPSHOT</grpc.version><!-- CURRENT_GRPC_VERSION -->
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      <version>0.1.24</version>
+
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <!-- required for jdk9 -->
+    <dependency>
+    <dependency>
+  </build>
+        <version>${grpc.version}</version>
+  <packaging>jar</packaging>
+      <version>4.13.2</version>
+              <goal>enforce</goal>
+      <groupId>junit</groupId>
+            <goals>
+      <groupId>org.mockito</groupId>
+        <artifactId>os-maven-plugin</artifactId>
+    <dependencies>
+</project>
+            </configuration>
+      <plugin>
+    </dependency>
+              <rules>
+        <artifactId>grpc-bom</artifactId>
+    <protobuf.version>3.25.8</protobuf.version>
+        <groupId>org.apache.maven.plugins</groupId>
+        <type>pom</type>
+    </dependency>
+            <configuration>
+  <properties>
+    <extensions>
+    </extensions>
+      </dependency>
+    <dependency>
+      <scope>test</scope>
+       for safely updating the version in our release process. -->
+  <url>https://github.com/grpc/grpc-java</url>
+      <artifactId>grpc-google-cloud-pubsub-v1</artifactId>
+      <groupId>com.google.api.grpc</groupId>
+      <groupId>io.grpc</groupId>
+        <executions>
+  </dependencyManagement>
+      <artifactId>grpc-stub</artifactId>
+        <version>3.5.0</version>
+    <dependency>
+    </dependency>
+
+    </dependency>
+    <maven.compiler.source>1.8</maven.compiler.source>
+  <modelVersion>4.0.0</modelVersion>
+    <plugins>
+  <name>example-gauth</name>
+      <groupId>io.grpc</groupId>
+
+    </dependency>
+    </plugins>
+              </rules>
+  <groupId>io.grpc</groupId>
+    <dependency>
+    </dependency>
+            <id>enforce</id>
+    <dependency>
+    </dependency>
+      </plugin>
+        <version>1.7.1</version>
+    <dependency>
+      <artifactId>grpc-protobuf</artifactId>
+      <artifactId>grpc-netty-shaded</artifactId>
+    <dependency>
+    <dependency>
+      </extension>
+      <dependency>
+  <build>
+      <artifactId>junit</artifactId>
+      <extension>
+      <scope>runtime</scope>
+        <artifactId>maven-enforcer-plugin</artifactId>
+        <groupId>io.grpc</groupId>
+          </execution>
+          <execution>
+        <scope>import</scope>
+  </dependencies>
+      <groupId>com.google.auth</groupId>
+      <artifactId>grpc-auth</artifactId>
+      <scope>test</scope>
+      <version>4.4.0</version>

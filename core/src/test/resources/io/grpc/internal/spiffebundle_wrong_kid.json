@@ -1,0 +1,14 @@
+          "kty": "RSA",
+  "trust_domains": {
+          "kid": "some_value",
+  }
+      "keys": [
+          "x5c": "VALUE_DOESN'T_MATTER"
+      ]
+    }
+          "use": "x509-svid",
+        {
+      "spiffe_sequence": 123,
+        }
+}{
+    "google.com": {

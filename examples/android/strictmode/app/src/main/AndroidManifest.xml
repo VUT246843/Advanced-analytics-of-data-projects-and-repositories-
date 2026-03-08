@@ -1,0 +1,23 @@
+        android:label="@string/app_name"
+<?xml version="1.0" encoding="utf-8"?>
+            </intent-filter>
+            android:name=".StrictModeHelloworldActivity"
+            android:exported="true" >
+            <intent-filter>
+        android:theme="@style/Base.V7.Theme.AppCompat.Light" >
+
+
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+        <activity
+    package="io.grpc.strictmodehelloworldexample" >
+</manifest>
+    </application>
+
+        android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        android:allowBackup="false"
+    <application
+        </activity>
+    <uses-permission android:name="android.permission.INTERNET" />

@@ -1,0 +1,937 @@
+     * </pre>
+      new io.grpc.stub.AbstractStub.StubFactory<TestServiceStub>() {
+     */
+    @java.lang.Override
+
+     * <pre>
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+    public io.grpc.stub.BlockingClientCall<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>
+
+      switch (methodId) {
+  }
+     * A unary call that is Idempotent.
+    public io.grpc.stub.StreamObserver<Req> invoke(
+          TestServiceGrpc.getUnaryCallMethod = getUnaryCallMethod =
+      }
+     */
+  public static TestServiceBlockingV2Stub newBlockingV2Stub(
+        if ((getStreamingInputCallMethod = TestServiceGrpc.getStreamingInputCallMethod) == null) {
+      responseType = io.grpc.testing.compiler.Test.StreamingOutputCallResponse.class,
+          getChannel(), getIdempotentCallMethod(), getCallOptions(), request);
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UnaryCall"))
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    protected TestServiceBlockingStub build(
+      };
+          getChannel().newCall(getSafeCallMethod(), getCallOptions()), request, responseObserver);
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+
+  public static final java.lang.String SERVICE_NAME = "grpc.testing.compiler.TestService";
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+   * Test service that supports all call types.
+      super(channel, callOptions);
+      io.grpc.testing.compiler.Test.SimpleResponse> getSafeCallMethod;
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+     * <pre>
+          getChannel().newCall(getStreamingOutputCallMethod(), getCallOptions()), request, responseObserver);
+      io.grpc.testing.compiler.Test.SimpleResponse> getUnaryCallMethod() {
+     * One request followed by one response.
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getFullBidiCallMethod;
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+      return io.grpc.stub.ClientCalls.asyncClientStreamingCall(
+    }
+              io.grpc.testing.compiler.Test.SimpleRequest,
+     * One request followed by a sequence of responses (streamed download).
+    /**
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "StreamingOutputCall"))
+     * stream of responses are returned to the client when the server starts with
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getHalfBidiCallMethod() {
+        .addMethod(
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse> responseObserver) {
+     * <pre>
+          getChannel().newCall(getIdempotentCallMethod(), getCallOptions()), request, responseObserver);
+     * <pre>
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse> responseObserver) {
+              .build();
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    }
+      extends io.grpc.stub.AbstractBlockingStub<TestServiceBlockingStub> {
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getStreamingOutputCallMethod;
+      extends io.grpc.stub.AbstractAsyncStub<TestServiceStub> {
+ * <pre>
+@io.grpc.stub.annotations.GrpcGenerated
+                service, METHODID_STREAMING_INPUT_CALL)))
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+    @io.grpc.ExperimentalApi("https://github.com/grpc/grpc-java/issues/10918")
+            new MethodHandlers<
+   * </pre>
+        if ((getSafeCallMethod = TestServiceGrpc.getSafeCallMethod) == null) {
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+     * A sequence of requests followed by one response (streamed upload).
+      super(channel, callOptions);
+              .setSampledToLocalTracing(true)
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse>) responseObserver);
+   */
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+              .setSampledToLocalTracing(true)
+              io.grpc.testing.compiler.Test.SimpleResponse>(
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+              .setSampledToLocalTracing(true)
+
+          getChannel(), getStreamingOutputCallMethod(), getCallOptions(), request);
+    /**
+  public interface AsyncService {
+  /**
+    @java.lang.SuppressWarnings("unchecked")
+                  io.grpc.testing.compiler.Test.SimpleResponse.getDefaultInstance()))
+      };
+      responseType = io.grpc.testing.compiler.Test.StreamingInputCallResponse.class,
+     * first request.
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+     * A sequence of requests with each request served by the server immediately.
+    public io.grpc.stub.BlockingClientCall<?, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>
+                service, METHODID_STREAMING_OUTPUT_CALL)))
+     */
+      return io.grpc.stub.ServerCalls.asyncUnimplementedStreamingCall(getImportMethod(), responseObserver);
+    public com.google.common.util.concurrent.ListenableFuture<io.grpc.testing.compiler.Test.SimpleResponse> safeCall(
+          io.grpc.stub.ServerCalls.asyncClientStreamingCall(
+                  io.grpc.testing.compiler.Test.SimpleRequest.getDefaultInstance()))
+              .addMethod(getHalfBidiCallMethod())
+              .build();
+
+     * One request followed by a sequence of responses (streamed download).
+     * </pre>
+    /**
+    }
+      new io.grpc.stub.AbstractStub.StubFactory<TestServiceBlockingV2Stub>() {
+     * The server returns the payload with client desired type and sizes.
+    default io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallRequest> import_(
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse>) responseObserver);
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+  private static final int METHODID_STREAMING_OUTPUT_CALL = 1;
+     * first request.
+   */
+     * <pre>
+
+     * <pre>
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse>newBuilder()
+          TestServiceGrpc.getFullBidiCallMethod = getFullBidiCallMethod =
+     * A unary call that is Idempotent.
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getFullBidiCallMethod() {
+              io.grpc.testing.compiler.Test.StreamingOutputCallResponse>(
+        @java.lang.Override
+        }
+     * <pre>
+     * A sequence of requests followed by one response (streamed upload).
+            new MethodHandlers<
+     * demonstrates the idea of full bidirectionality.
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+   * <pre>
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+   */
+     */
+     * <pre>
+     */
+      this.methodId = methodId;
+      }
+    }
+    if ((getIdempotentCallMethod = TestServiceGrpc.getIdempotentCallMethod) == null) {
+      synchronized (TestServiceGrpc.class) {
+    }
+        .addMethod(
+              .setType(io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse> getImportMethod;
+     * <pre>
+
+
+     */
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getStreamingOutputCallMethod(), responseObserver);
+     * demonstrates the idea of full bidirectionality.
+     * <pre>
+    /**
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+     * </pre>
+     * An RPC method whose Java name collides with a keyword, and whose generated
+
+     * </pre>
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "HalfBidiCall"))
+                  io.grpc.testing.compiler.Test.StreamingOutputCallRequest.getDefaultInstance()))
+   * </pre>
+    public io.grpc.testing.compiler.Test.SimpleResponse safeCall(io.grpc.testing.compiler.Test.SimpleRequest request) throws io.grpc.StatusException {
+   * <pre>
+          getChannel().newCall(getStreamingInputCallMethod(), getCallOptions()), responseObserver);
+    public io.grpc.testing.compiler.Test.SimpleResponse unaryCall(io.grpc.testing.compiler.Test.SimpleRequest request) {
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse>) responseObserver);
+     * As one request could lead to multiple responses, this interface
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse> responseObserver) {
+
+      requestType = io.grpc.testing.compiler.Test.SimpleRequest.class,
+    return TestServiceFutureStub.newStub(factory, channel);
+    }
+    }
+   */
+  /**
+     * One request followed by one response.
+          return (io.grpc.stub.StreamObserver<Req>) serviceImpl.streamingInputCall(
+
+        case METHODID_STREAMING_INPUT_CALL:
+      }
+     * The server returns the aggregated size of client payload as the result.
+    }
+     */
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+     */
+  }
+     * </pre>
+  /**
+     * <pre>
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getHalfBidiCallMethod;
+     * A sequence of requests followed by a sequence of responses.
+     * </pre>
+        io.grpc.testing.compiler.Test.SimpleRequest request) {
+    /**
+              .setSampledToLocalTracing(true)
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+        if (result == null) {
+
+                  io.grpc.testing.compiler.Test.SimpleRequest.getDefaultInstance()))
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      responseType = io.grpc.testing.compiler.Test.SimpleResponse.class,
+  @io.grpc.stub.annotations.RpcMethod(
+          getStreamingInputCallMethod(),
+        if ((getStreamingOutputCallMethod = TestServiceGrpc.getStreamingOutputCallMethod) == null) {
+     * A unary call that is Idempotent.
+      fullMethodName = SERVICE_NAME + '/' + "StreamingInputCall",
+     * </pre>
+      requestType = io.grpc.testing.compiler.Test.StreamingOutputCallRequest.class,
+     * </pre>
+    @java.lang.SuppressWarnings("unchecked")
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+    /**
+   * <pre>
+        if ((getUnaryCallMethod = TestServiceGrpc.getUnaryCallMethod) == null) {
+    if (result == null) {
+  }
+    }
+     * The server returns the client payload as-is.
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+     * <pre>
+
+     * first request.
+        halfBidiCall() {
+          TestServiceGrpc.getStreamingInputCallMethod = getStreamingInputCallMethod =
+     */
+      fullMethodName = SERVICE_NAME + '/' + "StreamingOutputCall",
+     * <pre>
+  /**
+    default io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallRequest> halfBidiCall(
+  @io.grpc.stub.annotations.RpcMethod(
+      requestType = io.grpc.testing.compiler.Test.StreamingInputCallRequest.class,
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getStreamingOutputCallMethod() {
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse> getUnaryCallMethod;
+    private final AsyncService serviceImpl;
+                  io.grpc.testing.compiler.Test.SimpleResponse.getDefaultInstance()))
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+      return io.grpc.stub.ServerCalls.asyncUnimplementedStreamingCall(getStreamingInputCallMethod(), responseObserver);
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse>) responseObserver);
+     * </pre>
+
+
+    public io.grpc.stub.BlockingClientCall<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>
+          getFullBidiCallMethod(),
+    @java.lang.Override
+              .addMethod(getSafeCallMethod())
+
+    protected TestServiceFutureStub build(
+
+    public io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallRequest> halfBidiCall(
+          break;
+    public java.util.Iterator<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> streamingOutputCall(
+
+          serviceImpl.safeCall((io.grpc.testing.compiler.Test.SimpleRequest) request,
+     * <pre>
+    /**
+    }
+   * </pre>
+    default io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallRequest> fullBidiCall(
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse>newBuilder()
+        import_() {
+    }
+     */
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+
+   */
+        }
+        }
+    /**
+  private static final class MethodHandlers<Req, Resp> implements
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+                service, METHODID_IMPORT)))
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSafeCallMethod(), responseObserver);
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse>) responseObserver);
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          getChannel(), getIdempotentCallMethod(), getCallOptions(), request);
+    public void streamingOutputCall(io.grpc.testing.compiler.Test.StreamingOutputCallRequest request,
+     * </pre>
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse>newBuilder()
+    }
+              io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+     */
+    default io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallRequest> streamingInputCall(
+      io.grpc.testing.compiler.Test.SimpleResponse> getIdempotentCallMethod;
+    }
+              .addMethod(getStreamingInputCallMethod())
+     * <pre>
+    }
+  /**
+    if ((getSafeCallMethod = TestServiceGrpc.getSafeCallMethod) == null) {
+
+  public static TestServiceStub newStub(io.grpc.Channel channel) {
+     * The server returns the client payload as-is.
+
+     */
+    @io.grpc.ExperimentalApi("https://github.com/grpc/grpc-java/issues/10918")
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+      synchronized (TestServiceGrpc.class) {
+        .addMethod(
+          getChannel(), getFullBidiCallMethod(), getCallOptions());
+     * <pre>
+    if ((getStreamingOutputCallMethod = TestServiceGrpc.getStreamingOutputCallMethod) == null) {
+/**
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+              .addMethod(getFullBidiCallMethod())
+    return getImportMethod;
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+        case METHODID_HALF_BIDI_CALL:
+      requestType = io.grpc.testing.compiler.Test.StreamingInputCallRequest.class,
+     * stream of responses are returned to the client when the server starts with
+      fullMethodName = SERVICE_NAME + '/' + "Import",
+              .setType(io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+     * A unary call that is Idempotent.
+   * </pre>
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+
+        case METHODID_FULL_BIDI_CALL:
+
+    /**
+
+    @java.lang.Override
+     */
+                  io.grpc.testing.compiler.Test.StreamingOutputCallResponse.getDefaultInstance()))
+    }
+      this.serviceImpl = serviceImpl;
+     * method should have a '_' appended.
+              .build();
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+     * The server buffers all the client requests and then serves them in order. A
+     * </pre>
+      requestType = io.grpc.testing.compiler.Test.SimpleRequest.class,
+  }
+     * As one request could lead to multiple responses, this interface
+     * An RPC method whose Java name collides with a keyword, and whose generated
+     * A unary call that is Safe.
+  }
+          getChannel().newCall(getImportMethod(), getCallOptions()), responseObserver);
+    /**
+          io.grpc.stub.ServerCalls.asyncServerStreamingCall(
+   * Test service that supports all call types.
+
+        .addMethod(
+      }
+          getChannel(), getStreamingInputCallMethod(), getCallOptions());
+    default void idempotentCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+                  io.grpc.testing.compiler.Test.StreamingOutputCallResponse.getDefaultInstance()))
+   * Test service that supports all call types.
+            new MethodHandlers<
+          io.grpc.stub.ServerCalls.asyncBidiStreamingCall(
+    }
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse> getIdempotentCallMethod;
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+     * </pre>
+          TestServiceGrpc.getHalfBidiCallMethod = getHalfBidiCallMethod =
+     * The server returns the aggregated size of client payload as the result.
+              io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "IdempotentCall"))
+
+    return getStreamingOutputCallMethod;
+  @io.grpc.stub.annotations.RpcMethod(
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+     * <pre>
+    }
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse>newBuilder()
+        case METHODID_IMPORT:
+    }
+              .setSafe(true)
+   * <pre>
+      return io.grpc.stub.ClientCalls.asyncBidiStreamingCall(
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+     * </pre>
+    }
+      };
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+  private static final int METHODID_SAFE_CALL = 2;
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+        result = serviceDescriptor;
+   * </pre>
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+                service, METHODID_IDEMPOTENT_CALL)))
+    public void safeCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+
+  /**
+
+
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+     * </pre>
+     * </pre>
+    }
+  }
+  private static final int METHODID_IMPORT = 7;
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+
+      return new TestServiceBlockingStub(channel, callOptions);
+     * <pre>
+
+              .setType(io.grpc.MethodDescriptor.MethodType.CLIENT_STREAMING)
+}
+              io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+        }
+     * <pre>
+     * </pre>
+          getChannel().newCall(getUnaryCallMethod(), getCallOptions()), request);
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+  public static abstract class TestServiceImplBase
+public final class TestServiceGrpc {
+
+   * <pre>
+              .setSampledToLocalTracing(true)
+    }
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+   */
+        fullBidiCall() {
+          getStreamingOutputCallMethod(),
+        default:
+    @java.lang.Override
+      fullMethodName = SERVICE_NAME + '/' + "SafeCall",
+      io.grpc.Channel channel) {
+     */
+          TestServiceGrpc.getImportMethod = getImportMethod =
+     * </pre>
+      methodType = io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+      io.grpc.testing.compiler.Test.StreamingInputCallResponse> getImportMethod() {
+      return io.grpc.stub.ClientCalls.blockingV2ServerStreamingCall(
+                  io.grpc.testing.compiler.Test.StreamingOutputCallRequest.getDefaultInstance()))
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+          getChannel(), getImportMethod(), getCallOptions());
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse> getStreamingInputCallMethod;
+      return io.grpc.stub.ClientCalls.asyncBidiStreamingCall(
+          getChannel(), getUnaryCallMethod(), getCallOptions(), request);
+  }
+     * One request followed by a sequence of responses (streamed download).
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>newBuilder()
+    public io.grpc.stub.BlockingClientCall<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse>
+      }
+    }
+  public static final class TestServiceBlockingStub
+     * The server buffers all the client requests and then serves them in order. A
+    if ((getUnaryCallMethod = TestServiceGrpc.getUnaryCallMethod) == null) {
+   * <pre>
+    }
+                  io.grpc.testing.compiler.Test.StreamingInputCallRequest.getDefaultInstance()))
+    return getHalfBidiCallMethod;
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    /**
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+     * A unary call that is Safe.
+      io.grpc.Channel channel) {
+      requestType = io.grpc.testing.compiler.Test.StreamingOutputCallRequest.class,
+      switch (methodId) {
+  @io.grpc.stub.annotations.RpcMethod(
+     * One request followed by a sequence of responses (streamed download).
+      return io.grpc.stub.ServerCalls.asyncUnimplementedStreamingCall(getHalfBidiCallMethod(), responseObserver);
+  }
+    if ((getStreamingInputCallMethod = TestServiceGrpc.getStreamingInputCallMethod) == null) {
+      fullMethodName = SERVICE_NAME + '/' + "UnaryCall",
+      io.grpc.testing.compiler.Test.SimpleResponse> getIdempotentCallMethod() {
+          getChannel().newCall(getFullBidiCallMethod(), getCallOptions()), responseObserver);
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+          return (io.grpc.stub.StreamObserver<Req>) serviceImpl.halfBidiCall(
+    /**
+          getChannel(), getHalfBidiCallMethod(), getCallOptions());
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+     * <pre>
+      synchronized (TestServiceGrpc.class) {
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse>newBuilder()
+            new MethodHandlers<
+    }
+    public io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallRequest> streamingInputCall(
+                  io.grpc.testing.compiler.Test.StreamingInputCallResponse.getDefaultInstance()))
+      requestType = io.grpc.testing.compiler.Test.SimpleRequest.class,
+    /**
+  public static final class TestServiceFutureStub
+        io.grpc.testing.compiler.Test.SimpleRequest request) {
+     * </pre>
+        case METHODID_STREAMING_OUTPUT_CALL:
+        .addMethod(
+   * A stub to allow clients to do ListenableFuture-style rpc calls to service TestService.
+
+              .build();
+
+  }
+  }
+    }
+          return new TestServiceBlockingV2Stub(channel, callOptions);
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse> responseObserver) {
+     * <pre>
+    public io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallRequest> import_(
+          io.grpc.stub.ServerCalls.asyncBidiStreamingCall(
+              io.grpc.testing.compiler.Test.StreamingInputCallResponse>(
+     * </pre>
+
+              io.grpc.testing.compiler.Test.SimpleResponse>(
+   * A stub to allow clients to do synchronous rpc calls to service TestService.
+      return io.grpc.stub.ClientCalls.asyncBidiStreamingCall(
+          serviceImpl.unaryCall((io.grpc.testing.compiler.Test.SimpleRequest) request,
+        case METHODID_IDEMPOTENT_CALL:
+     * demonstrates the idea of full bidirectionality.
+   * Creates a new async stub that supports all call types for the service
+
+          getChannel(), getStreamingOutputCallMethod(), getCallOptions(), request);
+                  io.grpc.testing.compiler.Test.SimpleResponse.getDefaultInstance()))
+     */
+     * A sequence of requests followed by a sequence of responses.
+     * One request followed by one response.
+    /**
+          return (io.grpc.stub.StreamObserver<Req>) serviceImpl.import_(
+                  io.grpc.testing.compiler.Test.SimpleRequest.getDefaultInstance()))
+        .build();
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse>) responseObserver);
+    return TestServiceStub.newStub(factory, channel);
+      extends io.grpc.stub.AbstractFutureStub<TestServiceFutureStub> {
+
+          getUnaryCallMethod(),
+              io.grpc.testing.compiler.Test.StreamingOutputCallResponse>(
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingInputCallResponse>) responseObserver);
+
+   * Test service that supports all call types.
+     * method should have a '_' appended.
+      new io.grpc.stub.AbstractStub.StubFactory<TestServiceFutureStub>() {
+     * A unary call that is Idempotent.
+          getChannel().newCall(getIdempotentCallMethod(), getCallOptions()), request);
+
+    }
+     * <pre>
+          getIdempotentCallMethod(),
+    default void safeCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+      io.grpc.testing.compiler.Test.StreamingInputCallResponse> getImportMethod;
+        @java.lang.Override
+        default:
+    default void unaryCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+    public io.grpc.testing.compiler.Test.SimpleResponse unaryCall(io.grpc.testing.compiler.Test.SimpleRequest request) throws io.grpc.StatusException {
+              io.grpc.testing.compiler.Test.StreamingOutputCallResponse>(
+        streamingOutputCall(io.grpc.testing.compiler.Test.StreamingOutputCallRequest request) {
+     */
+
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+        public TestServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+     * </pre>
+   */
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+    }
+  }
+    public com.google.common.util.concurrent.ListenableFuture<io.grpc.testing.compiler.Test.SimpleResponse> idempotentCall(
+      return TestServiceGrpc.bindService(this);
+          break;
+     */
+    }
+ */
+      return new TestServiceFutureStub(channel, callOptions);
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>newBuilder()
+     * One request followed by one response.
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+    }
+  }
+     * The server returns the payload with client desired type and sizes.
+   * Creates a new blocking-style stub that supports all types of calls on the service
+          throw new AssertionError();
+  // Static method descriptors that strictly reflect the proto.
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getIdempotentCallMethod(), responseObserver);
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse>) responseObserver);
+     * method should have a '_' appended.
+    /**
+     * A sequence of requests followed by a sequence of responses.
+        case METHODID_UNARY_CALL:
+     * </pre>
+    /**
+     * One request followed by one response.
+        }
+    }
+                  io.grpc.testing.compiler.Test.StreamingOutputCallResponse.getDefaultInstance()))
+     * <pre>
+     * A sequence of requests with each request served by the server immediately.
+
+        if ((getFullBidiCallMethod = TestServiceGrpc.getFullBidiCallMethod) == null) {
+              .build();
+package io.grpc.testing.compiler;
+     */
+      synchronized (TestServiceGrpc.class) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Import"))
+     */
+     * stream of responses are returned to the client when the server starts with
+      io.grpc.stub.ClientCalls.asyncServerStreamingCall(
+   * </pre>
+          serviceImpl.streamingOutputCall((io.grpc.testing.compiler.Test.StreamingOutputCallRequest) request,
+     */
+    /**
+     * </pre>
+    /**
+    public void idempotentCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+    }
+     * <pre>
+    return getStreamingInputCallMethod;
+      new io.grpc.stub.AbstractStub.StubFactory<TestServiceBlockingStub>() {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+  /**
+     */
+  }
+     */
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getFullBidiCallMethod;
+        public TestServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+              .setType(io.grpc.MethodDescriptor.MethodType.SERVER_STREAMING)
+          throw new AssertionError();
+    public io.grpc.testing.compiler.Test.SimpleResponse idempotentCall(io.grpc.testing.compiler.Test.SimpleRequest request) {
+              .build();
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getStreamingOutputCallMethod;
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+      return io.grpc.stub.ClientCalls.blockingBidiStreamingCall(
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+   * Test service that supports all call types.
+              .setSampledToLocalTracing(true)
+
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+      io.grpc.testing.compiler.Test.StreamingInputCallResponse> getStreamingInputCallMethod;
+     * A unary call that is Safe.
+ * Test service that supports all call types.
+
+    default void streamingOutputCall(io.grpc.testing.compiler.Test.StreamingOutputCallRequest request,
+            new MethodHandlers<
+      synchronized (TestServiceGrpc.class) {
+              io.grpc.testing.compiler.Test.SimpleResponse>(
+      io.grpc.testing.compiler.Test.SimpleResponse> getUnaryCallMethod;
+  }
+                  io.grpc.testing.compiler.Test.StreamingInputCallResponse.getDefaultInstance()))
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+      extends io.grpc.stub.AbstractBlockingStub<TestServiceBlockingV2Stub> {
+      methodType = io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+                service, METHODID_UNARY_CALL)))
+
+          getChannel().newCall(getUnaryCallMethod(), getCallOptions()), request, responseObserver);
+      fullMethodName = SERVICE_NAME + '/' + "FullBidiCall",
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+    public com.google.common.util.concurrent.ListenableFuture<io.grpc.testing.compiler.Test.SimpleResponse> unaryCall(
+     */
+    /**
+    io.grpc.stub.AbstractStub.StubFactory<TestServiceFutureStub> factory =
+      return io.grpc.stub.ClientCalls.blockingClientStreamingCall(
+  public static final class TestServiceBlockingV2Stub
+    public io.grpc.stub.BlockingClientCall<io.grpc.testing.compiler.Test.StreamingInputCallRequest, io.grpc.testing.compiler.Test.StreamingInputCallResponse>
+    }
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FullBidiCall"))
+     * </pre>
+    io.grpc.stub.AbstractStub.StubFactory<TestServiceBlockingStub> factory =
+    }
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+    io.grpc.stub.AbstractStub.StubFactory<TestServiceStub> factory =
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    }
+
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SafeCall"))
+     * <pre>
+          return new TestServiceBlockingStub(channel, callOptions);
+     * The server returns the client payload as-is.
+          TestServiceGrpc.getSafeCallMethod = getSafeCallMethod =
+                service, METHODID_FULL_BIDI_CALL)))
+    /**
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "StreamingInputCall"))
+  public static TestServiceFutureStub newFutureStub(
+      requestType = io.grpc.testing.compiler.Test.StreamingOutputCallRequest.class,
+    public io.grpc.testing.compiler.Test.SimpleResponse idempotentCall(io.grpc.testing.compiler.Test.SimpleRequest request) throws io.grpc.StatusException {
+    }
+          return new TestServiceStub(channel, callOptions);
+    /**
+  private TestServiceGrpc() {}
+    private TestServiceFutureStub(
+     */
+          getImportMethod(),
+     * <pre>
+    }
+     * <pre>
+      return io.grpc.stub.ServerCalls.asyncUnimplementedStreamingCall(getFullBidiCallMethod(), responseObserver);
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+  }
+      }
+     */
+              .addMethod(getUnaryCallMethod())
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+        }
+    private final int methodId;
+      responseType = io.grpc.testing.compiler.Test.SimpleResponse.class,
+        .addMethod(
+            new MethodHandlers<
+          getSafeCallMethod(),
+      io.grpc.testing.compiler.Test.StreamingInputCallResponse> getStreamingInputCallMethod() {
+      }
+     * </pre>
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      };
+     * <pre>
+  private static final int METHODID_IDEMPOTENT_CALL = 3;
+     */
+    private TestServiceBlockingStub(
+    public io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallRequest> fullBidiCall(
+              .addMethod(getIdempotentCallMethod())
+     * A unary call that is Safe.
+      methodType = io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+        }
+    public io.grpc.testing.compiler.Test.SimpleResponse safeCall(io.grpc.testing.compiler.Test.SimpleRequest request) {
+
+  public static final class TestServiceStub
+    return getIdempotentCallMethod;
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+   * A stub to allow clients to do limited synchronous rpc calls to service TestService.
+     * The server returns the payload with client desired type and sizes.
+  public static TestServiceBlockingStub newBlockingStub(
+        streamingInputCall() {
+        public TestServiceBlockingV2Stub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new TestServiceFutureStub(channel, callOptions);
+      io.grpc.Channel channel) {
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+              .setSampledToLocalTracing(true)
+  private static final int METHODID_FULL_BIDI_CALL = 5;
+    }
+      }
+    @io.grpc.ExperimentalApi("https://github.com/grpc/grpc-java/issues/10918")
+    }
+                  io.grpc.testing.compiler.Test.StreamingInputCallRequest.getDefaultInstance()))
+    /**
+    }
+
+      return new TestServiceBlockingV2Stub(channel, callOptions);
+    /**
+    }
+     * </pre>
+     * <pre>
+
+     * A sequence of requests with each request served by the server immediately.
+  @io.grpc.stub.annotations.RpcMethod(
+     * </pre>
+
+  @io.grpc.stub.annotations.RpcMethod(
+          serviceImpl.idempotentCall((io.grpc.testing.compiler.Test.SimpleRequest) request,
+  /**
+  @io.grpc.stub.annotations.RpcMethod(
+     */
+          getChannel(), getUnaryCallMethod(), getCallOptions(), request);
+  }
+
+   * Test service that supports all call types.
+    private TestServiceStub(
+    /**
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    }
+      super(channel, callOptions);
+        }
+    io.grpc.stub.AbstractStub.StubFactory<TestServiceBlockingV2Stub> factory =
+    return getFullBidiCallMethod;
+    }
+              .build();
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+  }
+
+          TestServiceGrpc.getStreamingOutputCallMethod = getStreamingOutputCallMethod =
+    /**
+
+    MethodHandlers(AsyncService serviceImpl, int methodId) {
+      }
+      responseType = io.grpc.testing.compiler.Test.StreamingInputCallResponse.class,
+    return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+      return io.grpc.stub.ClientCalls.blockingBidiStreamingCall(
+
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+    }
+              .setSampledToLocalTracing(true)
+      synchronized (TestServiceGrpc.class) {
+    }
+     * </pre>
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+  public static final io.grpc.ServerServiceDefinition bindService(AsyncService service) {
+
+   */
+     * The server returns the client payload as-is.
+
+      responseType = io.grpc.testing.compiler.Test.StreamingOutputCallResponse.class,
+          getHalfBidiCallMethod(),
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+     * The server returns the client payload as-is.
+    /**
+
+        .addMethod(
+    if ((getImportMethod = TestServiceGrpc.getImportMethod) == null) {
+     * The server buffers all the client requests and then serves them in order. A
+
+        }
+              .build();
+
+     */
+    return getSafeCallMethod;
+     * <pre>
+              .addMethod(getImportMethod())
+  }
+     * An RPC method whose Java name collides with a keyword, and whose generated
+     * A unary call that is Safe.
+      responseType = io.grpc.testing.compiler.Test.StreamingOutputCallResponse.class,
+
+     * </pre>
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          break;
+              .setType(io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+     * A sequence of requests followed by one response (streamed upload).
+      implements io.grpc.BindableService, AsyncService {
+
+              .setIdempotent(true)
+    }
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+      }
+      io.grpc.testing.compiler.Test.StreamingOutputCallResponse> getHalfBidiCallMethod;
+        .addMethod(
+  }
+                  io.grpc.testing.compiler.Test.StreamingOutputCallRequest.getDefaultInstance()))
+                service, METHODID_SAFE_CALL)))
+    /**
+          getChannel(), getSafeCallMethod(), getCallOptions(), request);
+     */
+     */
+    return TestServiceBlockingStub.newStub(factory, channel);
+      synchronized (TestServiceGrpc.class) {
+          return (io.grpc.stub.StreamObserver<Req>) serviceImpl.fullBidiCall(
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUnaryCallMethod(), responseObserver);
+    }
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse> getSafeCallMethod;
+        public TestServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+            new MethodHandlers<
+   * A stub to allow clients to do asynchronous rpc calls to service TestService.
+    private TestServiceBlockingV2Stub(
+        case METHODID_SAFE_CALL:
+     * </pre>
+   */
+              io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+    }
+     * The server returns the payload with client desired type and sizes.
+  /**
+     * The server returns the aggregated size of client payload as the result.
+      super(channel, callOptions);
+    return TestServiceBlockingV2Stub.newStub(factory, channel);
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingInputCallRequest,
+                service, METHODID_HALF_BIDI_CALL)))
+
+  /**
+ * </pre>
+      return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
+      return io.grpc.stub.ClientCalls.blockingBidiStreamingCall(
+     * </pre>
+    return getUnaryCallMethod;
+    if ((getHalfBidiCallMethod = TestServiceGrpc.getHalfBidiCallMethod) == null) {
+
+
+          getChannel().newCall(getSafeCallMethod(), getCallOptions()), request);
+    if ((getFullBidiCallMethod = TestServiceGrpc.getFullBidiCallMethod) == null) {
+        if ((getHalfBidiCallMethod = TestServiceGrpc.getHalfBidiCallMethod) == null) {
+    /**
+    /**
+     * <pre>
+              io.grpc.testing.compiler.Test.StreamingInputCallResponse>(
+    }
+              .addMethod(getStreamingOutputCallMethod())
+    }
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.StreamingOutputCallRequest, io.grpc.testing.compiler.Test.StreamingOutputCallResponse>newBuilder()
+      fullMethodName = SERVICE_NAME + '/' + "HalfBidiCall",
+    /**
+    @io.grpc.ExperimentalApi("https://github.com/grpc/grpc-java/issues/10918")
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+    public void unaryCall(io.grpc.testing.compiler.Test.SimpleRequest request,
+
+    protected TestServiceStub build(
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+   * Base class for the server implementation of the service TestService.
+        io.grpc.testing.compiler.Test.SimpleRequest request) {
+      fullMethodName = SERVICE_NAME + '/' + "IdempotentCall",
+      io.grpc.testing.compiler.Test.SimpleResponse> getSafeCallMethod() {
+          getChannel().newCall(getHalfBidiCallMethod(), getCallOptions()), responseObserver);
+          TestServiceGrpc.getIdempotentCallMethod = getIdempotentCallMethod =
+          break;
+        }
+    return result;
+    @java.lang.Override
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+        @java.lang.Override
+     */
+        @java.lang.Override
+      }
+  private static final int METHODID_STREAMING_INPUT_CALL = 4;
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+    /**
+
+
+          io.grpc.stub.ServerCalls.asyncBidiStreamingCall(
+        io.grpc.testing.compiler.Test.StreamingOutputCallRequest request) {
+        if ((getImportMethod = TestServiceGrpc.getImportMethod) == null) {
+    protected TestServiceBlockingV2Stub build(
+        if ((getIdempotentCallMethod = TestServiceGrpc.getIdempotentCallMethod) == null) {
+
+
+              io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+          getChannel(), getSafeCallMethod(), getCallOptions(), request);
+              .build();
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.StreamingOutputCallRequest,
+      methodType = io.grpc.MethodDescriptor.MethodType.CLIENT_STREAMING)
+  }
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.StreamingOutputCallResponse> responseObserver) {
+    @io.grpc.ExperimentalApi("https://github.com/grpc/grpc-java/issues/10918")
+      synchronized (TestServiceGrpc.class) {
+  }
+      synchronized (TestServiceGrpc.class) {
+        }
+      responseType = io.grpc.testing.compiler.Test.SimpleResponse.class,
+  private static final int METHODID_HALF_BIDI_CALL = 6;
+    }
+    }
+
+    @java.lang.Override
+
+      methodType = io.grpc.MethodDescriptor.MethodType.BIDI_STREAMING)
+              io.grpc.testing.compiler.Test.SimpleRequest,
+     * </pre>
+
+        }
+        }
+
+  private static final int METHODID_UNARY_CALL = 0;
+  @io.grpc.stub.annotations.RpcMethod(
+      return new TestServiceStub(channel, callOptions);
+            new MethodHandlers<
+     * As one request could lead to multiple responses, this interface
+              io.grpc.testing.compiler.Test.SimpleRequest,
+    }
+   */
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)

@@ -1,0 +1,340 @@
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      new io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceBlockingStub>() {
+  // Static method descriptors that strictly reflect the proto.
+      this.methodId = methodId;
+     * </pre>
+  }
+   * A stub to allow clients to do asynchronous rpc calls to service TestDeprecatedService.
+      super(channel, callOptions);
+
+          getChannel().newCall(getDeprecatedMethodMethod(), getCallOptions()), request);
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+    private TestDeprecatedServiceStub(
+        public TestDeprecatedServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+    /**
+      extends io.grpc.stub.AbstractFutureStub<TestDeprecatedServiceFutureStub> {
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+ * </pre>
+              (io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse>) responseObserver);
+        }
+          throw new AssertionError();
+
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+    protected TestDeprecatedServiceBlockingV2Stub build(
+          getChannel(), getDeprecatedMethodMethod(), getCallOptions(), request);
+    default void deprecatedMethod(io.grpc.testing.compiler.Test.SimpleRequest request,
+    }
+        io.grpc.testing.compiler.Test.SimpleRequest request) {
+     * <pre>
+        }
+     * </pre>
+     */
+   */
+    protected TestDeprecatedServiceFutureStub build(
+    }
+    @java.lang.Override
+    @java.lang.Deprecated
+  /**
+  }
+   */
+public final class TestDeprecatedServiceGrpc {
+    protected TestDeprecatedServiceBlockingStub build(
+     * <pre>
+    public io.grpc.stub.StreamObserver<Req> invoke(
+          getDeprecatedMethodMethod(),
+              .setResponseMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+    private final AsyncService serviceImpl;
+
+      responseType = io.grpc.testing.compiler.Test.SimpleResponse.class,
+    return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+      fullMethodName = SERVICE_NAME + '/' + "DeprecatedMethod",
+        if ((getDeprecatedMethodMethod = TestDeprecatedServiceGrpc.getDeprecatedMethodMethod) == null) {
+      requestType = io.grpc.testing.compiler.Test.SimpleRequest.class,
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+
+          getChannel().newCall(getDeprecatedMethodMethod(), getCallOptions()), request, responseObserver);
+            new MethodHandlers<
+        @java.lang.Override
+     * An RPC method that has been deprecated and should generate with Java's &#64;Deprecated annotation
+
+  public static abstract class TestDeprecatedServiceImplBase
+  @java.lang.Deprecated
+    @java.lang.Override
+  }
+  public static final class TestDeprecatedServiceBlockingStub
+     */
+   * A stub to allow clients to do ListenableFuture-style rpc calls to service TestDeprecatedService.
+    /**
+    private TestDeprecatedServiceBlockingV2Stub(
+  private static final int METHODID_DEPRECATED_METHOD = 0;
+    return TestDeprecatedServiceBlockingV2Stub.newStub(factory, channel);
+        default:
+   */
+    return result;
+  /**
+  public static final io.grpc.ServerServiceDefinition bindService(AsyncService service) {
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+
+   * <pre>
+  @java.lang.Deprecated
+    @java.lang.Override
+
+  public static TestDeprecatedServiceFutureStub newFutureStub(
+  }
+    private final int methodId;
+
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+    @java.lang.Deprecated
+      super(channel, callOptions);
+          return new TestDeprecatedServiceBlockingV2Stub(channel, callOptions);
+  @java.lang.Deprecated
+          getChannel(), getDeprecatedMethodMethod(), getCallOptions(), request);
+
+  /**
+  public static TestDeprecatedServiceBlockingStub newBlockingStub(
+      io.grpc.Channel channel) {
+  /**
+
+          TestDeprecatedServiceGrpc.getDeprecatedMethodMethod = getDeprecatedMethodMethod =
+              .build();
+        case METHODID_DEPRECATED_METHOD:
+    }
+ * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+    private TestDeprecatedServiceBlockingStub(
+    @java.lang.Deprecated
+      }
+    if (result == null) {
+  public static final class TestDeprecatedServiceStub
+    @java.lang.SuppressWarnings("unchecked")
+    io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceFutureStub> factory =
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      new io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceFutureStub>() {
+     * An RPC method that has been deprecated and should generate with Java's &#64;Deprecated annotation
+      io.grpc.Channel channel) {
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+
+      return new TestDeprecatedServiceStub(channel, callOptions);
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+    MethodHandlers(AsyncService serviceImpl, int methodId) {
+  @io.grpc.stub.annotations.RpcMethod(
+          return new TestDeprecatedServiceStub(channel, callOptions);
+     * </pre>
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+  }
+  @java.lang.Deprecated
+      synchronized (TestDeprecatedServiceGrpc.class) {
+  /**
+          return new TestDeprecatedServiceBlockingStub(channel, callOptions);
+
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+    if ((getDeprecatedMethodMethod = TestDeprecatedServiceGrpc.getDeprecatedMethodMethod) == null) {
+  /**
+   */
+
+    }
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+  @java.lang.Deprecated
+   * </pre>
+  private TestDeprecatedServiceGrpc() {}
+  }
+    return TestDeprecatedServiceBlockingStub.newStub(factory, channel);
+    protected TestDeprecatedServiceStub build(
+              .setRequestMarshaller(io.grpc.protobuf.lite.ProtoLiteUtils.marshaller(
+  private static final class MethodHandlers<Req, Resp> implements
+  public static final class TestDeprecatedServiceFutureStub
+      return TestDeprecatedServiceGrpc.bindService(this);
+  public static final java.lang.String SERVICE_NAME = "grpc.testing.compiler.TestDeprecatedService";
+      }
+    /**
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+      };
+   * <pre>
+        default:
+        @java.lang.Override
+        if (result == null) {
+    io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceStub> factory =
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeprecatedMethodMethod(), responseObserver);
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+}
+      };
+          break;
+package io.grpc.testing.compiler;
+    private TestDeprecatedServiceFutureStub(
+          serviceImpl.deprecatedMethod((io.grpc.testing.compiler.Test.SimpleRequest) request,
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+  public static final class TestDeprecatedServiceBlockingV2Stub
+    }
+
+                service, METHODID_DEPRECATED_METHOD)))
+    @java.lang.Deprecated
+    @java.lang.Override
+      extends io.grpc.stub.AbstractAsyncStub<TestDeprecatedServiceStub> {
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+      };
+              .setSampledToLocalTracing(true)
+      extends io.grpc.stub.AbstractBlockingStub<TestDeprecatedServiceBlockingStub> {
+              io.grpc.testing.compiler.Test.SimpleResponse>(
+     */
+   * <pre>
+  private static volatile io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+    }
+ */
+          return new TestDeprecatedServiceFutureStub(channel, callOptions);
+     * <pre>
+     * <pre>
+        io.grpc.stub.StreamObserver<io.grpc.testing.compiler.Test.SimpleResponse> responseObserver) {
+
+
+    }
+      this.serviceImpl = serviceImpl;
+   * Creates a new async stub that supports all call types for the service
+   * <pre>
+                  io.grpc.testing.compiler.Test.SimpleResponse.getDefaultInstance()))
+  }
+      return io.grpc.stub.ClientCalls.blockingV2UnaryCall(
+                  io.grpc.testing.compiler.Test.SimpleRequest.getDefaultInstance()))
+
+    }
+
+    }
+
+  }
+
+
+
+  /**
+      }
+    @java.lang.Deprecated
+    @java.lang.SuppressWarnings("unchecked")
+   * A stub to allow clients to do limited synchronous rpc calls to service TestDeprecatedService.
+     * An RPC method that has been deprecated and should generate with Java's &#64;Deprecated annotation
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+  }
+   */
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+    }
+
+   * </pre>
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+  }
+    io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceBlockingV2Stub> factory =
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+    }
+  public interface AsyncService {
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+@java.lang.Deprecated
+        }
+
+      new io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceBlockingV2Stub>() {
+  }
+        .addMethod(
+    }
+      io.grpc.testing.compiler.Test.SimpleResponse> getDeprecatedMethodMethod;
+        }
+  }
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+      return new TestDeprecatedServiceBlockingStub(channel, callOptions);
+          throw new AssertionError();
+              io.grpc.MethodDescriptor.<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse>newBuilder()
+  public static TestDeprecatedServiceStub newStub(io.grpc.Channel channel) {
+     * </pre>
+      }
+     * An RPC method that has been deprecated and should generate with Java's &#64;Deprecated annotation
+   */
+     * </pre>
+  /**
+        public TestDeprecatedServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+
+        public TestDeprecatedServiceBlockingV2Stub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+  }
+  }
+      io.grpc.testing.compiler.Test.SimpleResponse> getDeprecatedMethodMethod() {
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      synchronized (TestDeprecatedServiceGrpc.class) {
+     * <pre>
+    public io.grpc.testing.compiler.Test.SimpleResponse deprecatedMethod(io.grpc.testing.compiler.Test.SimpleRequest request) {
+    }
+   * A stub to allow clients to do synchronous rpc calls to service TestDeprecatedService.
+              io.grpc.testing.compiler.Test.SimpleRequest,
+      super(channel, callOptions);
+   */
+
+    @java.lang.Override
+    return TestDeprecatedServiceStub.newStub(factory, channel);
+   * Creates a new blocking-style stub that supports all types of calls on the service
+
+     */
+      switch (methodId) {
+              .build();
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+/**
+        @java.lang.Override
+
+    }
+          io.grpc.stub.ServerCalls.asyncUnaryCall(
+    }
+    public com.google.common.util.concurrent.ListenableFuture<io.grpc.testing.compiler.Test.SimpleResponse> deprecatedMethod(
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+   * </pre>
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeprecatedMethod"))
+    /**
+
+   * <pre>
+   * </pre>
+    @java.lang.Override
+    /**
+  public static io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest,
+
+      return new TestDeprecatedServiceFutureStub(channel, callOptions);
+     */
+        .build();
+  @java.lang.Deprecated
+  /**
+  public static TestDeprecatedServiceBlockingV2Stub newBlockingV2Stub(
+      return new TestDeprecatedServiceBlockingV2Stub(channel, callOptions);
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+      };
+      super(channel, callOptions);
+   */
+   * </pre>
+    public io.grpc.testing.compiler.Test.SimpleResponse deprecatedMethod(io.grpc.testing.compiler.Test.SimpleRequest request) throws io.grpc.StatusException {
+
+    public void deprecatedMethod(io.grpc.testing.compiler.Test.SimpleRequest request,
+        }
+    }
+   */
+      extends io.grpc.stub.AbstractBlockingStub<TestDeprecatedServiceBlockingV2Stub> {
+      new io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceStub>() {
+
+    }
+    io.grpc.MethodDescriptor<io.grpc.testing.compiler.Test.SimpleRequest, io.grpc.testing.compiler.Test.SimpleResponse> getDeprecatedMethodMethod;
+      switch (methodId) {
+              .addMethod(getDeprecatedMethodMethod())
+
+   * <pre>
+     * An RPC method that has been deprecated and should generate with Java's &#64;Deprecated annotation
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+        }
+    return getDeprecatedMethodMethod;
+    }
+@io.grpc.stub.annotations.GrpcGenerated
+   * Base class for the server implementation of the service TestDeprecatedService.
+    return TestDeprecatedServiceFutureStub.newStub(factory, channel);
+ * <pre>
+      implements io.grpc.BindableService, AsyncService {
+  /**
+   * </pre>
+        @java.lang.Override
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<TestDeprecatedServiceBlockingStub> factory =
+   * Test service that has been deprecated and should generate with Java's &#64;Deprecated annotation
+        result = serviceDescriptor;
+
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+    }
+   */
+        public TestDeprecatedServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {

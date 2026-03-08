@@ -1,0 +1,22 @@
+      "keys": [
+}      "spiffe_sequence": 123,
+    },
+        }
+        }
+    },
+    "google.com": {
+      "spiffe_sequence": 123,
+  "trust_domains": {
+  }
+          "x5c": "VALUE_DOESN'T_MATTER"
+          "kid": "some_value",
+    "google.com": {
+        {
+          "x5c": "VALUE_DOESN'T_MATTER"
+      "keys": [
+{
+          "use": "x509-svid",
+      ]
+        {
+      ]
+    "test.google.com.au": {}

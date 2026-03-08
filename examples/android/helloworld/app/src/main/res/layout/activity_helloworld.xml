@@ -1,0 +1,56 @@
+            android:text="Response:" />
+            android:orientation="horizontal">
+            android:id="@+id/send_button"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+                android:hint="Enter Port" />
+                android:layout_weight="2"
+
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+            android:scrollbars = "vertical"
+            android:layout_width="match_parent"
+        <EditText
+    <TextView
+              android:layout_height="match_parent"
+
+
+                android:layout_weight="1"
+                android:inputType="text"
+</LinearLayout>
+            android:text="Send Grpc Request" />
+              android:orientation="vertical" >
+                android:layout_height="wrap_content"
+            android:layout_height="match_parent"
+            android:textSize="16sp" />
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/message_edit_text"
+            android:paddingBottom="12dp"
+
+                android:layout_width="0dp"
+
+                android:inputType="numberDecimal"
+                android:hint="Enter Host" />
+    <LinearLayout
+    <EditText
+    <Button
+            android:paddingTop="12dp"
+                android:layout_width="0dp"
+            android:inputType="text"
+    <TextView
+            android:hint="Enter message to send" />
+              xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+              tools:context=".MainActivity"
+
+                android:id="@+id/host_edit_text"
+    </LinearLayout>
+                android:id="@+id/port_edit_text"
+            android:textSize="16sp"
+                android:layout_height="wrap_content"
+        <EditText
+            android:id="@+id/grpc_response_text"

@@ -1,0 +1,96 @@
+      </extension>
+    <dependencies>
+        <groupId>kr.motd.maven</groupId>
+              <goal>compile-custom</goal>
+
+      <artifactId>grpc-protobuf</artifactId>
+  <name>example-tls</name>
+  <dependencies>
+  <dependencyManagement>
+      <groupId>io.grpc</groupId>
+        <groupId>io.grpc</groupId>
+    <!-- required for jdk9 -->
+  </build>
+        </configuration>
+  <version>1.81.0-SNAPSHOT</version><!-- CURRENT_GRPC_VERSION -->
+  <build>
+    <extensions>
+
+  <artifactId>example-tls</artifactId>
+  </dependencies>
+       for safely updating the version in our release process. -->
+    <dependency>
+        <artifactId>os-maven-plugin</artifactId>
+        <groupId>org.xolstice.maven.plugins</groupId>
+  <modelVersion>4.0.0</modelVersion>
+      <groupId>io.grpc</groupId>
+        <version>1.7.1</version>
+            <goals>
+        </executions>
+        <executions>
+        <type>pom</type>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.target>1.8</maven.compiler.target>
+    <maven.compiler.source>1.8</maven.compiler.source>
+          </execution>
+        <groupId>org.apache.maven.plugins</groupId>
+  <url>https://github.com/grpc/grpc-java</url>
+    </dependencies>
+  <groupId>io.grpc</groupId>
+  <!-- Feel free to delete the comment at the end of these lines. It is just
+        <version>0.6.1</version>
+      <artifactId>grpc-netty-shaded</artifactId>
+    <dependency>
+      </plugin>
+        <artifactId>maven-enforcer-plugin</artifactId>
+      <plugin>
+            </configuration>
+  <packaging>jar</packaging>
+      <artifactId>grpc-stub</artifactId>
+              <goal>enforce</goal>
+              <goal>compile</goal>
+            </goals>
+    </dependency>
+            <goals>
+          <pluginArtifact>io.grpc:protoc-gen-grpc-java:${grpc.version}:exe:${os.detected.classifier}</pluginArtifact>
+        <version>3.5.0</version>
+          <pluginId>grpc-java</pluginId>
+      <plugin>
+          <protocArtifact>com.google.protobuf:protoc:${protoc.version}:exe:${os.detected.classifier}</protocArtifact>
+    </dependency>
+      </dependency>
+  </dependencyManagement>
+  </properties>
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+      <groupId>io.grpc</groupId>
+        <configuration>
+
+        <artifactId>protobuf-maven-plugin</artifactId>
+              <rules>
+              </rules>
+          <execution>
+            <id>enforce</id>
+        <version>${grpc.version}</version>
+        <scope>import</scope>
+                <requireUpperBoundDeps/>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        <artifactId>grpc-bom</artifactId>
+        <executions>
+          </execution>
+    </dependency>
+    </plugins>
+      <extension>
+    <dependency>
+
+      </plugin>
+</project>
+      <dependency>
+            </goals>
+    <grpc.version>1.81.0-SNAPSHOT</grpc.version><!-- CURRENT_GRPC_VERSION -->
+            <configuration>
+        </executions>
+    <plugins>
+          <execution>
+    <protoc.version>3.25.8</protoc.version>
+    </extensions>
+  <properties>

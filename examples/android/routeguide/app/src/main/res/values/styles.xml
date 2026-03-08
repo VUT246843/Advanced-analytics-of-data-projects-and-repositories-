@@ -1,0 +1,12 @@
+    <!-- Base application theme. -->
+<resources>
+
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+        <!-- Customize your theme here. -->
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+</resources>
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+

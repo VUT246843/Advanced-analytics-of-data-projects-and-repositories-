@@ -1,0 +1,11 @@
+      "keys": [
+        {
+      "spiffe_sequence": 123,
+  "trust_domains": {
+  }
+      ]
+          "x5c": "VALUE_DOESN'T_MATTER"
+    }
+}    "google.com": {
+{
+        }

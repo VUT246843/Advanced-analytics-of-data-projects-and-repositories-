@@ -1,0 +1,13 @@
+}  "trust_domains": {
+    }
+{
+          "kty": "RSA",
+        {
+  }
+      ]
+          "use": "x509-svid",
+        }
+    "google.com": {
+      "keys": [
+          "x5c": ["UNPARSABLE_CERTIFICATE"]
+      "spiffe_sequence": 123,

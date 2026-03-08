@@ -1,0 +1,41 @@
+
+
+  contents: read
+  push:
+    runs-on: ubuntu-24.04-arm
+  arm64:
+        java-version: ${{ matrix.jre }}
+
+    strategy:
+  - cron: '54 19 * * SUN' # weekly at a "random" time
+        distribution: 'temurin'
+  schedule:
+    - name: Gradle cache
+      matrix:
+      with:
+          ${{ runner.os }}-gradle-
+          ~/.gradle/wrapper
+      fail-fast: false # Should swap to true if we grow a large matrix
+
+    - uses: actions/checkout@v4
+          ~/.gradle/caches
+    - 'v1.*'
+      uses: actions/cache@v4
+    - master
+on:
+    steps:
+    - name: Build
+        key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+permissions:
+        path: |
+
+        jre: [17]
+
+
+        restore-keys: |
+      run: ./gradlew -Dorg.gradle.parallel=true -Dorg.gradle.jvmargs='-Xmx1g' -PskipAndroid=true -PskipCodegen=true -PerrorProne=false test
+jobs:
+    - uses: actions/setup-java@v4
+    branches:
+name: GitHub Actions Branch Testing
+      with:
